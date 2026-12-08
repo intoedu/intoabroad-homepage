@@ -454,6 +454,14 @@ body:has(.cta-bar) { padding-bottom: 84px; }
 .ft-links .btn { min-width: 0; height: 44px; line-height: 44px; font-size: 14px; padding: 0 20px; }
 .ft-meta { font-size: 13px; color: var(--gray); line-height: 1.9; }
 
+/* 해외 지부: 국기 + 나라 이름. 신·구 푸터 모두에서 같은 마크업을 씁니다. */
+.ft-branch { padding: 26px 0; margin-bottom: 26px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ft-branch-title { font-size: 15px; font-weight: 700; color: var(--ink); margin: 0 0 14px; }
+.ft-flags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.ft-flags a, .ft-branch-item { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.ft-flags img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .08); flex: none; }
+.ft-flags a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ==========================================================================
    기존 마크업 호환 레이어
 
@@ -697,6 +705,8 @@ a.card:hover { border-color: var(--gray); transform: translateY(-2px); }
     padding: 8px 12px; white-space: nowrap; word-break: keep-all;
   }
   .ft-links .btn-primary, .footer-links .btn-primary { grid-column: 1 / -1; }
+  /* 지부 네 곳이 3+1 로 갈라지지 않도록 폰에서는 2×2 로 맞춥니다. */
+  .ft-flags { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
   .count-box { min-width: 0; flex: 1; }
   .count-n { font-size: 26px; }
 
