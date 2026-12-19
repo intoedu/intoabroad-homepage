@@ -856,3 +856,62 @@ html:lang(zh) .hero .t-title { word-break: normal; }
 @media (max-width: 767px) {
   .hd .lang a { padding: 7px 7px; }
 }
+
+/* ---------- 중국어(zh-Hans) 타이포 ----------
+   한자 글꼴(PingFang·微软雅黑)에는 800 굵기가 없어 700 으로 맞추고, 작은 글자의 음수 자간을 풉니다.
+   제목은 한 줄 끝에 글자 하나가 남지 않도록 균형 줄바꿈을 씁니다. */
+html:lang(zh) .bold,
+html:lang(zh) .cal-event-label,
+html:lang(zh) .cal-fly,
+html:lang(zh) .cal-num-row td,
+html:lang(zh) .card .flag,
+html:lang(zh) .card .more,
+html:lang(zh) .card h3,
+html:lang(zh) .chap-item h4,
+html:lang(zh) .chap-n,
+html:lang(zh) .count-n,
+html:lang(zh) .cta-price,
+html:lang(zh) .dct,
+html:lang(zh) .detail-phone-cta h3,
+html:lang(zh) .dintro h2,
+html:lang(zh) .dphone-num a,
+html:lang(zh) .dsec h3,
+html:lang(zh) .dtitle,
+html:lang(zh) .feat-card h4,
+html:lang(zh) .footer-contact .tel,
+html:lang(zh) .ft-tel,
+html:lang(zh) .page-head h1,
+html:lang(zh) .price-box .pn,
+html:lang(zh) .prog-card h3,
+html:lang(zh) .prog-eyebrow,
+html:lang(zh) .prog-price,
+html:lang(zh) .qa-a span,
+html:lang(zh) .qa-q,
+html:lang(zh) .region-card .flag,
+html:lang(zh) .region-card .more,
+html:lang(zh) .region-card h3,
+html:lang(zh) .sec-head .eyebrow,
+html:lang(zh) .section h2,
+html:lang(zh) .section h3,
+html:lang(zh) .section-label,
+html:lang(zh) .stat-cap,
+html:lang(zh) .t-h1,
+html:lang(zh) .t-h2,
+html:lang(zh) .t-h3,
+html:lang(zh) .t-typo,
+html:lang(zh) .tbl .name,
+html:lang(zh) .tbl .price,
+html:lang(zh) .tier-name,
+html:lang(zh) .tier-now,
+html:lang(zh) /* ---------- 큰 숫자 강조 ---------- */
+
+.stat-big,
+html:lang(zh) /* ---------- 타입 스케일 ---------- */
+
+.t-title,
+html:lang(zh) /* 마감 태그 — js/site.js 가 날짜를 보고 붙입니다. 클래스명은 바꾸지 마세요. */
+.prog-ribbon { font-weight: 700; }
+html:lang(zh) :is(.tier-now,.cta-price,.prog-price,.ft-tel,.count-n,.section h2,.feat-card h4,.prog-card h3,.dphone-num a,.footer-contact .tel,.price-box .pn span) { letter-spacing: 0; }
+html:lang(zh) :is(.t-title,.t-typo,.page-head h1,.stat-big,.price-box .pn) { letter-spacing: -.01em; }
+html:lang(zh) :is(h1,h2,.lead,.t-h6) { text-wrap: balance; }
+html:lang(zh) body { line-break: strict; }
